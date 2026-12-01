@@ -1,0 +1,5 @@
+dados/atendas_cs.db
+dados/atendas_cs.db-*
+dados/senhas_iniciais.txt
+dados/backups/
+__pycache__/

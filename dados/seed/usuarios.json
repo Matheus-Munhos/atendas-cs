@@ -1,0 +1,42 @@
+[
+  {
+    "nome": "Amanda",
+    "email": "amandas@atendas.com.br",
+    "perfil": "gestao"
+  },
+  {
+    "nome": "Giovanna Boraczynski",
+    "email": "giovanna.boraczynski@atendas.com.br",
+    "perfil": "cs",
+    "cs_nome": "Giovanna",
+    "regional": "SP Minas"
+  },
+  {
+    "nome": "Camila Rodrigues",
+    "email": "camila.rodrigues@atendas.com.br",
+    "perfil": "cs",
+    "cs_nome": "Camila",
+    "regional": "SP Interior"
+  },
+  {
+    "nome": "Rafaela",
+    "email": "rafaela@atendas.com.br",
+    "perfil": "cs",
+    "cs_nome": "Rafaela",
+    "regional": "Centro Sul"
+  },
+  {
+    "nome": "Jéssica Gianini",
+    "email": "jessica.gianini@atendas.com.br",
+    "perfil": "cs",
+    "cs_nome": "Jéssica",
+    "regional": "Costa Leste"
+  },
+  {
+    "nome": "Maria Eduarda",
+    "email": "mariaeduarda@atendas.com.br",
+    "perfil": "cs",
+    "cs_nome": "Maria Eduarda",
+    "regional": "Equatorial"
+  }
+]
